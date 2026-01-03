@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan - Adam & Claudia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Background Music -->
+    <audio id="wedding-music" loop>
+        <source src="assets/music/song1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- COVER PAGE -->
+   <div class="cover-page" style="background-image: url('assets/images/bg1.jpg')" id="cover-page">
+        <!-- Background Pattern -->
+      <!-- Background Pattern -->
+<div class="bg-pattern" style="
+    background-image: url('assets/images/bg-pattern.png');
+    background-size: cover; /* atau 'contain', '200px 200px', dll */
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.1; /* atur opacity sesuai keinginan */
+"></div>
+        
+        <!-- Animated Flowers -->
+        <div class="flower flower-1">
+            <svg viewBox="0 0 100 100">
+                <path d="M50,20 C60,10 70,15 80,25 C90,35 85,45 75,50 C65,55 55,50 50,40 C45,50 35,55 25,50 C15,45 10,35 20,25 C30,15 40,10 50,20Z" 
+                      fill="rgba(183, 110, 121, 0.1)" stroke="rgba(183, 110, 121, 0.2)" stroke-width="1"/>
+                <circle cx="50" cy="50" r="8" fill="rgba(212, 175, 55, 0.3)"/>
+            </svg>
+        </div>
+        
+        <div class="flower flower-2">
+            <svg viewBox="0 0 100 100">
+                <path d="M50,10 C65,0 80,10 85,25 C90,40 80,55 65,60 C50,65 35,55 30,40 C25,25 35,10 50,10Z" 
+                      fill="rgba(212, 175, 55, 0.1)" stroke="rgba(212, 175, 55, 0.2)" stroke-width="1"/>
+            </svg>
+        </div>
+        
+        <div class="flower flower-3">
+            <svg viewBox="0 0 100 100">
+                <path d="M50,15 C65,5 80,10 85,25 C90,40 85,55 70,60 C55,65 40,55 35,40 C30,25 35,10 50,15Z" 
+                      fill="rgba(183, 110, 121, 0.08)" stroke="rgba(183, 110, 121, 0.15)" stroke-width="1"/>
+                <path d="M50,85 C35,75 20,80 15,65 C10,50 15,35 30,30 C45,25 60,35 65,50 C70,65 65,80 50,85Z" 
+                      fill="rgba(212, 175, 55, 0.08)" stroke="rgba(212, 175, 55, 0.15)" stroke-width="1"/>
+            </svg>
+        </div>
+        
+        <div class="flower flower-4">
+            <svg viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="30" fill="none" stroke="rgba(183, 110, 121, 0.15)" stroke-width="1"/>
+                <path d="M50,20 L65,35 L80,20 L65,5 L50,20Z M50,80 L65,65 L80,80 L65,95 L50,80Z M20,50 L35,65 L20,80 L5,65 L20,50Z M80,50 L65,35 L80,20 L95,35 L80,50Z" 
+                      fill="rgba(212, 175, 55, 0.1)"/>
+            </svg>
+        </div>
+
+        <!-- Floating Petals -->
+        <div id="petals-container"></div>
+
+        <!-- Main Content Container -->
+        <div class="cover-content">
+            <div class="cover-border">
+                <!-- Border Decorations -->
+                <div class="border-svg border-top"></div>
+                <div class="border-svg border-bottom"></div>
+                <div class="corner-dot corner-tl"></div>
+                <div class="corner-dot corner-tr"></div>
+                <div class="corner-dot corner-bl"></div>
+                <div class="corner-dot corner-br"></div>
+
+                <h1 class="cover-title">UNDANGAN<br><span class="title-glow">PERNIKAHAN</span></h1>
+                
+                <div class="couple-names">
+                    <div class="name name-adam">Adam</div>
+                    
+                    <div class="svg-heart-container">
+                        <svg class="svg-heart" viewBox="0 0 100 100">
+                            <path class="heart-path" d="M50,85 C30,70 15,55 10,40 C5,25 10,15 20,10 C30,5 40,10 50,20 C60,10 70,5 80,10 C90,15 95,25 90,40 C85,55 70,70 50,85Z"/>
+                        </svg>
+                    </div>
+                    
+                    <div class="ampersand">&</div>
+                    
+                    <div class="name name-claudia">Claudia</div>
+                </div>
+                
+                <div class="cover-guest">
+                    Kepada YTH Bapak/Ibu/Saudara/i
+                </div>
+                
+                <div class="cover-apology">
+                    <em></em>
+                </div>
+                
+                <a href="invitation.html" class="open-invitation-btn" id="open-invitation">
+                    <i class="fas fa-envelope-open-text"></i>
+                    Buka Undangan
+                </a>
+            </div>
+        </div>
+        
+       
+    </div>
+
+    <script src="js/main.js"></script>
+
+</body>
+</html>

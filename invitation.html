@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undangan Pernikahan Adam & Claudia</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;600&family=Playfair+Display:wght@400;600;700&family=Great+Vibes&family=Cormorant+Garamond:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- LightGallery CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/css/lightgallery-bundle.min.css">
+</head>
+<body class="invitation-page">
+    <!-- Background Music -->
+    <audio id="wedding-music" loop>
+        <source src="assets/music/song1.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music Toggle -->
+        <i class="fas fa-music"></i>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="main-nav" id="main-nav">
+        <div class="nav-container">
+            <a href="#home" class="nav-link active" data-section="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </a>
+            <a href="#couple" class="nav-link" data-section="couple">
+                <i class="fas fa-heart"></i>
+                <span>Mempelai</span>
+            </a>
+            <a href="#timeline" class="nav-link" data-section="timeline">
+                <i class="fas fa-calendar-alt"></i>
+                <span>Acara</span>
+            </a>
+            <a href="#gallery" class="nav-link" data-section="gallery">
+                <i class="fas fa-images"></i>
+                <span>Galeri</span>
+            </a>
+            <a href="#rsvp" class="nav-link" data-section="rsvp">
+                <i class="fas fa-envelope"></i>
+                <span>RSVP</span>
+            </a>
+            <a href="#footer" class="nav-link" data-section="footer">
+                <i class="fas fa-hands"></i>
+                <span>Doa</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- Scroll Indicator -->
+    <div class="scroll-indicator">
+        <div class="scroll-line"></div>
+        <div class="scroll-progress"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="section hero-section" id="home" style="
+    background-image: url('assets/images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh;
+">
+        <div class="hero-content">
+            <!-- Custom SVG Elements -->
+            <div class="custom-svg ring-svg" style="top: 10%; left: 5%;">
+                <svg viewBox="0 0 150 150">
+                    <circle cx="75" cy="75" r="70" fill="none" stroke="var(--gold)" stroke-width="1" stroke-dasharray="5,5"/>
+                    <circle cx="75" cy="75" r="50" fill="none" stroke="var(--rose-gold)" stroke-width="1"/>
+                </svg>
+            </div>
+            
+            <div class="custom-svg floral-svg" style="bottom: 15%; right: 8%;">
+                <svg viewBox="0 0 100 100">
+                    <path d="M50,20 C60,10 70,15 80,25 C90,35 85,45 75,50 C65,55 55,50 50,40 C45,50 35,55 25,50 C15,45 10,35 20,25 C30,15 40,10 50,20Z" 
+                          fill="none" stroke="var(--rose-gold)" stroke-width="1"/>
+                </svg>
+            </div>
+
+            <h1 class="hero-title">Adam & Claudia</h1>
+            <p class="hero-subtitle">Undangan Pernikahan</p>
+            
+            <!-- Countdown Timer -->
+            <div class="countdown" id="countdown">
+                <div class="countdown-item">
+                    <span class="countdown-number" id="days">14</span>
+                    <span class="countdown-label">Hari</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="hours">04</span>
+                    <span class="countdown-label">Jam</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="minutes">23</span>
+                    <span class="countdown-label">Menit</span>
+                </div>
+                <div class="countdown-item">
+                    <span class="countdown-number" id="seconds">00</span>
+                    <span class="countdown-label">Detik</span>
+                </div>
+            </div>
+            
+            <div class="hero-date">
+                <i class="fas fa-heart" style="color: var(--rose-gold); margin-right: 10px;"></i>
+                Sabtu, 15 Juni 2026
+            </div>
+            
+            <!-- Scroll Down Arrow -->
+            <div class="scroll-down">
+                <a href="#couple" class="scroll-link">
+                    <i class="fas fa-chevron-down"></i>
+                    <span>Lihat Undangan</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Couple Section dengan Background -->
+    <section class="section" id="couple" style="
+        background-image: url('assets/images/bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    ">
+        <div class="section-content">
+            <h2 class="section-title">Mempelai</h2>
+            
+            <div class="couple-container">
+                <div class="couple-card">
+                    <div class="couple-img-wrapper">
+                        <img src="assets/images/bg-cover.jpg" 
+                             alt="Adam" class="couple-img">
+                        <div class="couple-overlay">
+                            <i class="fas fa-male"></i>
+                        </div>
+                    </div>
+                    <h3 class="couple-name">Adam Pratama</h3>
+                    <p class="couple-role">Putra pertama dari</p>
+                    <p class="couple-parents">Bapak Agus & Ibu Sari</p>
+                    <div class="couple-info">
+                        <p><i class="fas fa-graduation-cap"></i> Sarjana Teknik Informatika</p>
+                        <p><i class="fas fa-briefcase"></i> Software Engineer</p>
+                        <p><i class="fas fa-heart"></i> Lahir di Jakarta, 12 April 1995</p>
+                    </div>
+                </div>
+                
+                <div class="couple-love">
+                    <div class="love-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <p class="love-quote">
+                        "Cinta sejati bukan tentang menemukan orang yang sempurna,<br>
+                        tapi tentang belajar melihat orang yang tidak sempurna<br>
+                        dengan cara yang sempurna."
+                    </p>
+                </div>
+                
+                <div class="couple-card">
+                    <div class="couple-img-wrapper">
+                        <img src="assets/images/bg-cover.jpg" 
+                             alt="Claudia" class="couple-img">
+                        <div class="couple-overlay">
+                            <i class="fas fa-female"></i>
+                        </div>
+                    </div>
+                    <h3 class="couple-name">Claudia Putri</h3>
+                    <p class="couple-role">Putri kedua dari</p>
+                    <p class="couple-parents">Bapak Budi & Ibu Rina</p>
+                    <div class="couple-info">
+                        <p><i class="fas fa-graduation-cap"></i> Sarjana Arsitektur</p>
+                        <p><i class="fas fa-briefcase"></i> Interior Designer</p>
+                        <p><i class="fas fa-heart"></i> Lahir di Bandung, 8 Agustus 1996</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="couple-story">
+                <h3><i class="fas fa-book-open"></i> Kisah Cinta Kami</h3>
+                <p>
+                    Kami bertemu pertama kali di tahun 2018 dalam sebuah acara seminar teknologi. 
+                    Dari pertemanan biasa, berkembang menjadi hubungan yang lebih serius. 
+                    Setelah 4 tahun bersama, akhirnya kami memutuskan untuk mengikat janji suci.
+                    Perjalanan cinta kami penuh dengan tawa, air mata, dan pelajaran berharga 
+                    yang membuat hubungan ini semakin kuat.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section dengan Background -->
+    <section class="section" id="timeline" style="
+        background-image: url('assets/images/bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    ">
+        <div class="section-content">
+            <h2 class="section-title">Jadwal Acara</h2>
+            
+            <div class="timeline-container">
+                <div class="timeline-event" id="akad">
+                    <div class="event-icon">
+                        <i class="fas fa-mosque"></i>
+                    </div>
+                    <div class="event-content">
+                        <h3>Akad Nikah</h3>
+                        <div class="event-time">
+                            <i class="fas fa-clock"></i> 08:00 - 10:00 WIB
+                        </div>
+                        <div class="event-date">
+                            <i class="fas fa-calendar"></i> Sabtu, 15 Juni 2026
+                        </div>
+                        <div class="event-location">
+                            <i class="fas fa-map-marker-alt"></i> Masjid Al-Hikmah
+                        </div>
+                        <p class="event-address">
+                            Jl. Merdeka No. 123, Jakarta Pusat<br>
+                            <small><i class="fas fa-info-circle"></i> Dress code: Formal Muslim</small>
+                        </p>
+                        <a href="https://maps.google.com/?q=Jl.+Merdeka+No.+123,+Jakarta+Pusat" 
+                           target="_blank" class="event-map-btn">
+                            <i class="fas fa-directions"></i> Lihat di Peta
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="timeline-divider">
+                    <div class="divider-line"></div>
+                    <div class="divider-icon">
+                        <i class="fas fa-arrow-down"></i>
+                    </div>
+                </div>
+                
+                <div class="timeline-event" id="resepsi">
+                    <div class="event-icon">
+                        <i class="fas fa-glass-cheers"></i>
+                    </div>
+                    <div class="event-content">
+                        <h3>Resepsi Pernikahan</h3>
+                        <div class="event-time">
+                            <i class="fas fa-clock"></i> 11:00 - 14:00 WIB
+                        </div>
+                        <div class="event-date">
+                            <i class="fas fa-calendar"></i> Sabtu, 15 Juni 2026
+                        </div>
+                        <div class="event-location">
+                            <i class="fas fa-map-marker-alt"></i> Ballroom Grand Hotel
+                        </div>
+                        <p class="event-address">
+                            Jl. Sudirman No. 456, Jakarta Selatan<br>
+                            <small><i class="fas fa-info-circle"></i> Dress code: Formal / Semi-Formal</small><br>
+                            <small><i class="fas fa-car"></i> Parkir tersedia di basement hotel</small>
+                        </p>
+                        <a href="https://maps.google.com/?q=Jl.+Sudirman+No.+456,+Jakarta+Selatan" 
+                           target="_blank" class="event-map-btn">
+                            <i class="fas fa-directions"></i> Lihat di Peta
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Map Section -->
+            <div class="map-container">
+                <h3><i class="fas fa-map-marked-alt"></i> Peta Lokasi Resepsi</h3>
+                <div id="map" class="wedding-map"></div>
+                <div class="map-notes">
+                    <p><i class="fas fa-car"></i> <strong>Akses Parkir:</strong> Masuk melalui gate utama, parkir tersedia di basement lantai 1-3</p>
+                    <p><i class="fas fa-bus"></i> <strong>Transportasi Umum:</strong> Stasiun MRT Sudirman (5 menit jalan kaki)</p>
+                    <p><i class="fas fa-wheelchair"></i> <strong>Aksesibilitas:</strong> Tersedia akses untuk difabel</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section dengan Background -->
+    <section class="section" id="gallery" style="
+        background-image: url('assets/images/bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    ">
+        <div class="section-content">
+            <h2 class="section-title">Galeri Kenangan</h2>
+            <p class="section-subtitle">Momen-momen berharga dalam perjalanan cinta kami</p>
+            
+            <div class="gallery-container" id="gallery-container">
+                <!-- Gallery items will be loaded by JavaScript -->
+            </div>
+            
+            <div class="gallery-controls">
+                <button class="gallery-btn prev-btn">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                <button class="gallery-btn next-btn">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- RSVP Section dengan Background -->
+    <section class="section" id="rsvp" style="
+        background-image: url('assets/images/bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    ">
+        <div class="section-content">
+            <h2 class="section-title">Konfirmasi Kehadiran</h2>
+            <p class="section-subtitle">Mohon konfirmasi kehadiran Anda sebelum 10 Juni 2024</p>
+            
+            <div class="rsvp-container">
+                <form class="rsvp-form" id="rsvp-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name"><i class="fas fa-user"></i> Nama Lengkap</label>
+                            <input type="text" id="name" class="form-control" placeholder="Nama lengkap Anda" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact"><i class="fas fa-phone"></i> No. WhatsApp / Email</label>
+                            <input type="text" id="contact" class="form-control" placeholder="08xxxxxxx / email@domain.com" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="guests"><i class="fas fa-users"></i> Jumlah Tamu</label>
+                            <select id="guests" class="form-control" required>
+                                <option value="">Pilih jumlah tamu</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                                <option value="3">3 Orang</option>
+                                <option value="4">4 Orang atau lebih</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="attendance"><i class="fas fa-calendar-check"></i> Konfirmasi Kehadiran</label>
+                            <select id="attendance" class="form-control" required>
+                                <option value="">Konfirmasi kehadiran</option>
+                                <option value="yes">Ya, akan hadir</option>
+                                <option value="no">Maaf, tidak bisa hadir</option>
+                                <option value="maybe">Masih belum pasti</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="message"><i class="fas fa-comment"></i> Ucapan & Doa</label>
+                        <textarea id="message" class="form-control" rows="4" placeholder="Tulis ucapan dan doa untuk kami (opsional)"></textarea>
+                    </div>
+                    
+                    <div class="form-actions">
+                        <button type="submit" class="submit-btn">
+                            <i class="fas fa-paper-plane"></i> Kirim Konfirmasi
+                        </button>
+                        <button type="button" class="whatsapp-btn" id="whatsapp-btn">
+                            <i class="fab fa-whatsapp"></i> Kirim via WhatsApp
+                        </button>
+                    </div>
+                </form>
+                
+                <div class="rsvp-info">
+                    <h3><i class="fas fa-info-circle"></i> Informasi Penting</h3>
+                    <ul>
+                        <li><i class="fas fa-check-circle"></i> Konfirmasi kehadiran paling lambat 10 Juni 2024</li>
+                        <li><i class="fas fa-check-circle"></i> Tempat duduk akan disesuaikan dengan konfirmasi</li>
+                        <li><i class="fas fa-check-circle"></i> Untuk pertanyaan lebih lanjut, hubungi +62 812-3456-7890</li>
+                        <li><i class="fas fa-check-circle"></i> Buku tamu digital akan dikirim via email/WhatsApp</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gift Section dengan Background -->
+    <section class="section" id="gift" style="
+        background-image: url('assets/images/bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    ">
+        <div class="section-content">
+            <h2 class="section-title">Hadiah Pernikahan</h2>
+            <p class="section-subtitle">Kehadiran dan doa Anda sudah lebih dari cukup. Namun jika berkenan memberikan hadiah:</p>
+            
+            <div class="gift-options">
+                <div class="gift-option">
+                    <div class="gift-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>Transfer Bank</h3>
+                    <div class="gift-details">
+                        <p><strong>Bank BCA</strong></p>
+                        <p class="account-number">123-456-7890</p>
+                        <p>a.n. Adam Pratama</p>
+                        <button class="copy-btn" data-account="123-456-7890">
+                            <i class="fas fa-copy"></i> Salin Nomor Rekening
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="gift-option">
+                    <div class="gift-icon">
+                        <i class="fas fa-money-bill-wave"></i>
+                    </div>
+                    <h3>Amplop Digital</h3>
+                    <div class="gift-details">
+                        <p>Kirim melalui link berikut:</p>
+                        <a href="https://link.amplopdigital.com/adamclaudia" 
+                           target="_blank" class="digital-envelope">
+                            <i class="fas fa-envelope"></i> Buka Amplop Digital
+                        </a>
+                        <p><small>Link aman dan terenkripsi</small></p>
+                    </div>
+                </div>
+                
+                <div class="gift-option">
+                    <div class="gift-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Hadian Fisik</h3>
+                    <div class="gift-details">
+                        <p>Bisa dikirim ke alamat:</p>
+                        <p class="address">
+                            Grand Hotel Ballroom<br>
+                            Jl. Sudirman No. 456<br>
+                            Jakarta Selatan 12190<br>
+                            <small>(Atas nama Adam & Claudia)</small>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer dengan Background -->
+    <footer class="section" id="footer" style="
+        background-image: url('assets/images/bg.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        min-height: 100vh;
+    ">
+        <div class="footer-content">
+            <div class="quran-verse">
+                <i class="fas fa-quote-left"></i>
+                <p>
+                    "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri, 
+                    supaya kamu cenderung dan merasa tenteram kepadanya, dan dijadikan-Nya diantaramu rasa kasih dan sayang. 
+                    Sesungguhnya pada yang demikian itu benar-benar terdapat tanda-tanda bagi kaum yang berfikir."
+                </p>
+                <p class="verse-source">(QS. Ar-Rum: 21)</p>
+                <i class="fas fa-quote-right"></i>
+            </div>
+            
+            <div class="couple-signature">
+                <h3 class="signature-title">Adam & Claudia</h3>
+                <p class="signature-subtitle">15 Juni 202</p>
+            </div>
+            
+            <div class="thank-you">
+                <p>Terima kasih atas kehadiran, doa, dan restu Bapak/Ibu/Saudara/i sekalian</p>
+                <p>Kami sangat berbahagia dapat berbagi kebahagiaan dengan Anda</p>
+            </div>
+            
+            <div class="contact-info">
+                <h4><i class="fas fa-address-book"></i> Kontak Keluarga</h4>
+                <div class="contact-list">
+                    <div class="contact-item">
+                        <strong>Keluarga Adam:</strong> +62 812-3456-7891 (Bapak Agus)
+                    </div>
+                    <div class="contact-item">
+                        <strong>Keluarga Claudia:</strong> +62 812-3456-7892 (Bapak Budi)
+                    </div>
+                </div>
+            </div>
+            
+            <div class="social-links">
+                <a href="https://wa.me/6281234567890" target="_blank" class="social-link">
+                    <i class="fab fa-whatsapp"></i>
+                </a>
+                <a href="https://instagram.com/adamclaudia" target="_blank" class="social-link">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="mailto:adam.claudia@gmail.com" class="social-link">
+                    <i class="fas fa-envelope"></i>
+                </a>
+                <a href="#home" class="social-link scroll-top">
+                    <i class="fas fa-home"></i>
+                </a>
+            </div>
+            
+            <div class="copyright">
+                <p>© 2026 Undangan Pernikahan Digital Adam & Claudia. Made with <i class="fas fa-heart"></i> for our special day.</p>
+                <p class="credit">Design & Development by Wedding Invitation Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- LightGallery Container -->
+    <div id="lightgallery" style="display: none;"></div>
+
+    <!-- Back to Top Button -->
+    <a href="#home" class="back-to-top">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lightgallery/2.7.1/lightgallery.min.js"></script>
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/main.js"></script>
+    
+    <script>
+        // Initialize invitation page
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize music
+// Initialize music player
+const musicToggle = document.getElementById('music-toggle');
+const weddingMusic = document.getElementById('wedding-music');
+let isPlaying = false;
+
+// Try to play music automatically when page loads
+weddingMusic.play().then(() => {
+    isPlaying = true;
+    updateMusicToggle();
+}).catch(() => {
+    // If autoplay blocked, wait for user interaction
+    document.addEventListener('click', function playOnFirstClick() {
+        weddingMusic.play().then(() => {
+            isPlaying = true;
+            updateMusicToggle();
+        });
+        document.removeEventListener('click', playOnFirstClick);
+    });
+});
+
+// Update music toggle icon and color
+function updateMusicToggle() {
+    if (!musicToggle) return;
+    
+    if (isPlaying) {
+        musicToggle.innerHTML = '<i class="fas fa-pause"></i>';
+        musicToggle.style.color = 'var(--gold)';
+    } else {
+        musicToggle.innerHTML = '<i class="fas fa-music"></i>';
+        musicToggle.style.color = 'var(--rose-gold)';
+    }
+}
+
+// Toggle play/pause when music button clicked
+if (musicToggle) {
+    musicToggle.addEventListener('click', function() {
+        if (isPlaying) {
+            weddingMusic.pause();
+        } else {
+            weddingMusic.play();
+        }
+        isPlaying = !isPlaying;
+        updateMusicToggle();
+    });
+}
+
+// Update toggle when music ends or errors
+weddingMusic.addEventListener('ended', () => {
+    isPlaying = false;
+    updateMusicToggle();
+});
+
+weddingMusic.addEventListener('pause', () => {
+    isPlaying = false;
+    updateMusicToggle();
+});
+
+weddingMusic.addEventListener('play', () => {
+    isPlaying = true;
+    updateMusicToggle();
+});
+            
+            // Initialize countdown
+            function updateCountdown() {
+                const weddingDate = new Date('June 15, 2026 08:00:00').getTime(); // UBAH TANGGAL KE 2026
+                const now = new Date().getTime();
+                const timeLeft = weddingDate - now;
+                
+                const days = Math.floor(timeLeft / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((timeLeft % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((timeLeft % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
+                
+                document.getElementById('days').textContent = days.toString().padStart(2, '0');
+                document.getElementById('hours').textContent = hours.toString().padStart(2, '0');
+                document.getElementById('minutes').textContent = minutes.toString().padStart(2, '0');
+                document.getElementById('seconds').textContent = seconds.toString().padStart(2, '0');
+            }
+            
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            
+            // Initialize map
+            function initMap() {
+                const map = L.map('map').setView([-6.2088, 106.8456], 15);
+                
+                L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+                    attribution: '© OpenStreetMap contributors'
+                }).addTo(map);
+                
+                L.marker([-6.2088, 106.8456]).addTo(map)
+                    .bindPopup(`
+                        <b>Grand Hotel Ballroom</b><br>
+                        <i class="fas fa-map-marker-alt"></i> Jl. Sudirman No. 456, Jakarta Selatan<br>
+                        <i class="fas fa-clock"></i> Sabtu, 15 Juni 2026 | 11:00 - 14:00 WIB
+                    `)
+                    .openPopup();
+            }
+            
+            initMap();
+            
+// Initialize gallery
+function initGallery() {
+ const galleryData = [
+                    {
+ src: 'assets/images/bg-cover.jpg',
+thumb: 'assets/images/bg-cover.jpg',
+title: 'Pertemuan Pertama',
+desc: 'Tempat di mana semua bermulai'
+                    },
+                    {
+                        
+src: 'assets/images/bg2.jpg',
+ thumb: 'assets/images/bg2.jpg',
+  title: 'Liburan Bersama',
+    desc: 'Momen bahagia di pantai'
+                    },
+                    {
+                        
+src: 'assets/images/bg3.jpg',
+    thumb: 'assets/images/bg3.jpg',
+     title: 'Kencan Romantis',
+        desc: 'Makan malam spesial'
+                    },
+                    {
+                        
+src: 'assets/images/bg4.jpg',
+    thumb: 'assets/images/bg4.jpg',
+     title: 'Pre-Wedding',
+        desc: 'Sesi foto di taman'
+                    },
+                    {
+                        
+src: 'assets/images/bg5.jpg',
+    thumb: 'assets/images/bg5.jpg',
+                        title: 'Lamaran',
+                        desc: 'Momen spesial lamaran'
+                    },
+                    {
+                        src: 'assets/images/bg6.jpg',
+                        thumb: 'assets/images/bg6.jpg',
+                        title: 'Persiapan Pernikahan',
+                        desc: 'Mempersiapkan hari bahagia'
+                    }
+                ];
+                
+                const galleryContainer = document.getElementById('gallery-container');
+                const lightgallery = document.getElementById('lightgallery');
+                
+                galleryData.forEach((item, index) => {
+                    // Gallery item
+                    const galleryItem = document.createElement('div');
+                    galleryItem.className = 'gallery-item';
+                    galleryItem.innerHTML = `
+                        <div class="gallery-item-inner">
+                            <img src="${item.thumb}" alt="${item.title}" class="gallery-thumb">
+                            <div class="gallery-overlay">
+                                <h4>${item.title}</h4>
+                                <p>${item.desc}</p>
+                                <i class="fas fa-expand"></i>
+                            </div>
+                        </div>
+                    `;
+                    
+                    galleryItem.addEventListener('click', () => {
+                        // Open LightGallery
+                        const items = galleryData.map((img, i) => ({
+                            src: img.src,
+                            thumb: img.thumb,
+                            subHtml: `<h4>${img.title}</h4><p>${img.desc}</p>`
+                        }));
+                        
+                        const gallery = window.lightGallery(lightgallery, {
+                            dynamic: true,
+                            dynamicEl: items,
+                            download: false,
+                            share: false,
+                            autoplay: false,
+                            progressBar: true,
+                            index: index
+                        });
+                        
+                        gallery.openGallery(index);
+                    });
+                    
+                    galleryContainer.appendChild(galleryItem);
+                    
+                    // LightGallery item
+                    const lgItem = document.createElement('a');
+                    lgItem.href = item.src;
+                    lgItem.innerHTML = `<img src="${item.thumb}" alt="${item.title}">`;
+                    lightgallery.appendChild(lgItem);
+                });
+            }
+            
+            initGallery();
+            
+            // RSVP form submission
+            document.getElementById('rsvp-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = {
+                    name: document.getElementById('name').value,
+                    contact: document.getElementById('contact').value,
+                    guests: document.getElementById('guests').value,
+                    attendance: document.getElementById('attendance').value,
+                    message: document.getElementById('message').value
+                };
+                
+                // Simulate submission
+                alert('Terima kasih! Konfirmasi kehadiran Anda telah berhasil dikirim.');
+                this.reset();
+            });
+            
+            // WhatsApp button
+            document.getElementById('whatsapp-btn').addEventListener('click', function() {
+                const name = document.getElementById('name').value || 'Tamu Undangan';
+                const guests = document.getElementById('guests').value || '1';
+                const attendance = document.getElementById('attendance').value || 'yes';
+                
+                const message = `Halo, saya ${name} ingin mengkonfirmasi kehadiran untuk pernikahan Adam & Claudia.%0A%0AJumlah tamu: ${guests} orang%0AKonfirmasi: ${attendance === 'yes' ? 'Akan hadir' : 'Tidak bisa hadir'}%0A%0ATerima kasih!`;
+                
+                window.open(`https://wa.me/6281234567890?text=${message}`, '_blank');
+            });
+            
+            // Copy bank account
+            document.querySelectorAll('.copy-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const account = this.getAttribute('data-account');
+                    navigator.clipboard.writeText(account)
+                        .then(() => {
+                            this.innerHTML = '<i class="fas fa-check"></i> Tersalin!';
+                            setTimeout(() => {
+                                this.innerHTML = '<i class="fas fa-copy"></i> Salin Nomor Rekening';
+                            }, 2000);
+                        });
+                });
+            });
+        });
+    </script>
+</body>
+</html>

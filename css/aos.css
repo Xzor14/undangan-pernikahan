@@ -1,0 +1,65 @@
+/* AOS Custom Styles */
+[data-aos] {
+    pointer-events: none;
+}
+
+[data-aos].aos-animate {
+    pointer-events: auto;
+}
+
+/* Custom animations */
+[data-aos="fade-up-slow"] {
+    transform: translateY(50px);
+    opacity: 0;
+    transition-property: transform, opacity;
+}
+
+[data-aos="fade-up-slow"].aos-animate {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+[data-aos="zoom-in-slow"] {
+    transform: scale(0.9);
+    opacity: 0;
+    transition-property: transform, opacity;
+}
+
+[data-aos="zoom-in-slow"].aos-animate {
+    transform: scale(1);
+    opacity: 1;
+}
+
+[data-aos="slide-left"] {
+    transform: translateX(100px);
+    opacity: 0;
+    transition-property: transform, opacity;
+}
+
+[data-aos="slide-left"].aos-animate {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+[data-aos="slide-right"] {
+    transform: translateX(-100px);
+    opacity: 0;
+    transition-property: transform, opacity;
+}
+
+[data-aos="slide-right"].aos-animate {
+    transform: translateX(0);
+    opacity: 1;
+}
+
+[data-aos="flip-up"] {
+    transform: perspective(1000px) rotateX(90deg);
+    opacity: 0;
+    transform-origin: bottom;
+    transition-property: transform, opacity;
+}
+
+[data-aos="flip-up"].aos-animate {
+    transform: perspective(1000px) rotateX(0);
+    opacity: 1;
+}
